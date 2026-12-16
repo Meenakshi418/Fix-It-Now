@@ -142,4 +142,4 @@ The backend is being prepared for deployment using Render, with PostgreSQL hoste
 
 ---
 
-**Project Status:** Backend MVP development completed; deployment in progress.
+**Project Status:** Deloyed. Backend URL : https://fixitnow-api-xiqu.onrender.com
